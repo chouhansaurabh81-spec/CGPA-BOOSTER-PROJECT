@@ -1,0 +1,147 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(120deg,
+            #0f2027,
+            #2c5364);
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* CONTAINERS */
+
+.container,
+.login-container {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    width: 90%;
+
+    max-width: 500px;
+
+    color: white;
+
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+h1 {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+
+/* INPUT */
+
+input,
+select {
+
+    width: 90%;
+
+    padding: 10px;
+
+    margin: 10px 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    outline: none;
+}
+
+
+/* TABLE */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+}
+
+th {
+
+    background: rgba(0, 255, 255, 0.2);
+
+    color: cyan;
+
+    padding: 10px;
+}
+
+td {
+
+    padding: 10px;
+
+    text-align: center;
+}
+
+
+/* BUTTON */
+
+button {
+
+    padding: 10px 15px;
+
+    margin: 5px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: cyan;
+
+    color: black;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+
+    background: magenta;
+
+    color: white;
+}
+
+
+/* RESULT */
+
+#result {
+
+    text-align: center;
+
+    margin-top: 20px;
+}
+
+
+/* MESSAGE */
+
+#message {
+
+    text-align: center;
+
+    color: lightgreen;
+}

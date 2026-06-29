@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Booster</title>
+
+    <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <div class="login-container" id="loginPage">
+
+        <h1>Register / Login</h1>
+
+        <input type="text"
+               id="username"
+               placeholder="Enter Username">
+
+        <input type="password"
+               id="password"
+               placeholder="Enter Password">
+
+        <button onclick="registerUser()">
+            Register
+        </button>
+
+        <button onclick="login()">
+            Login
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+
+    <!-- MAIN APP -->
+
+    <div class="container"
+         id="mainApp"
+         style="display:none;">
+
+        <h1>CGPA Booster</h1>
+
+        <table id="table">
+
+            <tr>
+                <th>Subject</th>
+                <th>Credits</th>
+                <th>Grade</th>
+                <th>Remove</th>
+            </tr>
+
+        </table>
+
+        <button onclick="addRow()">
+            Add Subject
+        </button>
+
+        <button onclick="calculateCGPA()">
+            Calculate CGPA
+        </button>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+        <h2 id="result">
+            CGPA: 0
+        </h2>
+
+    </div>
+
+    <script src="project.js"></script>
+
+</body>
+</html>
